@@ -1,0 +1,80 @@
+.quadri-form {
+    background-color: #ffffff;
+}
+
+.divQuadriForm {
+    padding: 0 20px 30px 20px;
+}
+
+.divQuadriLogin {
+    padding: 25px;
+}
+
+.divQuadriSucesso {
+    padding: 0 20px 30px 20px;
+}
+
+.quadri-sou {
+    background: #3b4aff;
+    color: #ffffff;
+    padding: 3rem 0.75rem 3.125rem 3.125rem;
+    border-top-left-radius: 0.25rem;
+    border-top-right-radius: 0.25rem;
+}
+
+.quadri-sou-titulo {
+    font-size: 2rem;
+    word-break: break-word;
+    hyphens: unset;
+}
+
+.quadri-sou-texto {
+}
+
+.quadri-field {
+    padding: 10px 0;
+}
+
+.spinnerValidaCep,
+.spinnerBtnQuadriEnviar,
+.spinnerBtnCadastrarProfessor {
+    left: 100%;
+    z-index: 1;
+    border: 3px solid #f3f3f3;
+    border-radius: 50%;
+    border-top: 3px solid #3498db !important;
+    width: 25px;
+    height: 25px;
+    -webkit-animation: spinBtn 2s linear infinite;
+    animation: spinBtn 2s linear infinite;
+    display: block;
+    margin: 10px 0px 15px 0px;
+}
+
+@-webkit-keyframes spinBtn {
+    0% {
+        -webkit-transform: rotate(0deg);
+    }
+
+    100% {
+        -webkit-transform: rotate(360deg);
+    }
+}
+
+@keyframes spinBtn {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+.btnDelProfessor {
+    background-color: red !important;
+}
+
+.formQuadriErro {
+    color: red;
+}

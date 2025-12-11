@@ -1,0 +1,78 @@
+.elementor-37340 .elementor-element.elementor-element-59899873>.elementor-container {
+    max-width: 500px;
+    text-align: left;
+}
+
+.elementor-37340 .elementor-element.elementor-element-59899873 {
+    overflow: hidden;
+    transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding: 0px 0px 0px 0px;
+}
+
+.elementor-37340 .elementor-element.elementor-element-59899873,
+.elementor-37340 .elementor-element.elementor-element-59899873>.elementor-background-overlay {
+    border-radius: 0px 0px 15px 15px;
+}
+
+.elementor-37340 .elementor-element.elementor-element-59899873>.elementor-background-overlay {
+    transition: background 0.3s, border-radius 0.3s, opacity 0.3s;
+}
+
+.elementor-37340 .elementor-element.elementor-element-2217881a>.elementor-element-populated,
+.elementor-37340 .elementor-element.elementor-element-2217881a>.elementor-element-populated>.elementor-background-overlay,
+.elementor-37340 .elementor-element.elementor-element-2217881a>.elementor-background-slideshow {
+    border-radius: 0px 0px 15px 15px;
+}
+
+.elementor-37340 .elementor-element.elementor-element-2217881a>.elementor-element-populated {
+    transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+    margin: 0px 0px 0px 0px;
+    --e-column-margin-right: 0px;
+    --e-column-margin-left: 0px;
+    padding: 8px 8px 8px 8px;
+}
+
+.elementor-37340 .elementor-element.elementor-element-2217881a>.elementor-element-populated>.elementor-background-overlay {
+    transition: background 0.3s, border-radius 0.3s, opacity 0.3s;
+}
+
+.elementor-37340 .elementor-element.elementor-element-2c639f98>.elementor-widget-container {
+    margin: 0px 0px 0px 0px;
+    padding: 0px 0px 0px 0px;
+}
+
+.elementor-37340 .elementor-element.elementor-element-2c639f98 {
+    width: 100%;
+    max-width: 100%;
+}
+
+#elementor-popup-modal-37340 .dialog-message {
+    width: 19vw;
+    height: auto;
+}
+
+#elementor-popup-modal-37340 {
+    justify-content: flex-end;
+    align-items: flex-start;
+}
+
+#elementor-popup-modal-37340 .dialog-widget-content {
+    animation-duration: 0.5s;
+    border-radius: 5px 5px 5px 5px;
+    box-shadow: 2px 8px 23px 3px rgba(0, 0, 0, 0.2);
+    margin: 48px 4px 0px 0px;
+}
+
+@media(max-width:1366px) {
+    #elementor-popup-modal-37340 .dialog-message {
+        width: 29.5vw;
+    }
+}
+
+@media(max-width:1024px) {
+    #elementor-popup-modal-37340 .dialog-message {
+        width: 39vw;
+    }
+}

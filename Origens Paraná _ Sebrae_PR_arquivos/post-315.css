@@ -1,0 +1,294 @@
+.elementor-kit-315 {
+    --e-global-color-primary: #36802d ;
+    --e-global-color-secondary: #36802d ;
+    --e-global-color-text: #121921;
+    --e-global-color-accent: #36802d ;
+    --e-global-color-2f1c8aa: #00021912;
+    --e-global-color-0988867: #EFF3EE;
+    --e-global-color-0298451: #FFFFFF;
+    --e-global-color-e02f553: #000000;
+    --e-global-color-c085df1: #FF80C8;
+    --e-global-color-2ade067: #BE64E3;
+    --e-global-color-181ce1f: #8F85F4;
+    --e-global-color-bb1c908: #FBEC76;
+    --e-global-color-d383445: #E7F79E;
+    --e-global-color-d9ee508: #CADF61;
+    --e-global-color-a9ac04a: #9FF0BD;
+    --e-global-color-92b2e71: #90D275;
+    --e-global-color-a79083d: #61B466;
+    --e-global-color-d6c1417: #E0565D;
+    --e-global-color-da9d8f6: #F39D72;
+    --e-global-color-c41158e: #F2AFAB;
+    --e-global-color-b85e1c3: #061041;
+    --e-global-color-54b1c68: #1A275F;
+    --e-global-color-cdee5e7: #485585;
+    --e-global-color-d4a2ac2: #8F9BBA;
+    --e-global-color-c0af93c: #A3AED0;
+    --e-global-color-9f6f82e: #E0E5F2;
+    --e-global-color-b2fd125: #E9EDF7;
+    --e-global-color-c802f94: #F4F7FE;
+    --e-global-color-286958a: #FAFCFE;
+    --e-global-color-323bd82: #205C39;
+    --e-global-color-cf9ec30: #9BB94C;
+    --e-global-color-a8eb42d: #6EA952;
+    --e-global-color-3c21f78: #36802d ;
+    --e-global-color-91ab28c: #36802d ;
+    --e-global-color-1b57bff: #36802d ;
+    --e-global-color-4e3e802: #36802d ;
+    --e-global-color-ca749bd: #3B89FF;
+    --e-global-typography-primary-font-family: "Campuni";
+    --e-global-typography-primary-font-weight: bold;
+    --e-global-typography-secondary-font-family: "Campuni";
+    --e-global-typography-secondary-font-weight: normal;
+    --e-global-typography-text-font-family: "Figtree";
+    --e-global-typography-text-font-size: 16px;
+    --e-global-typography-text-font-weight: 400;
+    --e-global-typography-accent-font-family: "Figtree";
+    --e-global-typography-accent-font-weight: 500;
+    --e-global-typography-fc4993b-font-family: "Figtree";
+    --e-global-typography-fc4993b-font-size: 20px;
+    --e-global-typography-fc4993b-font-weight: 400;
+    --e-global-typography-9f9e222-font-family: "Figtree";
+    --e-global-typography-9f9e222-font-size: 18px;
+    --e-global-typography-9f9e222-font-weight: 400;
+    --e-global-typography-e3dd51e-font-family: "Figtree";
+    --e-global-typography-e3dd51e-font-size: 14px;
+    --e-global-typography-e3dd51e-font-weight: 400;
+    --e-global-typography-c619031-font-family: "Figtree";
+    --e-global-typography-c619031-font-size: 12px;
+    --e-global-typography-c619031-font-weight: 700;
+    font-family: "Figtree", Sans-serif;
+    font-size: 16px;
+    font-weight: normal;
+    background-color: var(--e-global-color-0298451);
+}
+
+.elementor-kit-315 a {
+    color: var(--e-global-color-ca749bd);
+}
+
+.elementor-kit-315 a:hover {
+    color: var(--e-global-color-3c21f78);
+}
+
+.elementor-kit-315 h1 {
+    font-family: "Campuni", Sans-serif;
+    font-size: 44px;
+}
+
+.elementor-kit-315 h2 {
+    font-family: "Campuni", Sans-serif;
+    font-size: 38px;
+}
+
+.elementor-kit-315 h3 {
+    font-family: "Campuni", Sans-serif;
+    font-size: 34px;
+    font-weight: 700;
+}
+
+.elementor-kit-315 h4 {
+    font-family: "Campuni", Sans-serif;
+    font-size: 32px;
+}
+
+.elementor-kit-315 h5 {
+    font-family: "Campuni", Sans-serif;
+    font-size: 28px;
+    font-weight: 900;
+    text-transform: uppercase;
+}
+
+.elementor-kit-315 h6 {
+    font-family: "Campuni", Sans-serif;
+    font-size: 24px;
+}
+
+.elementor-kit-315 button,
+.elementor-kit-315 input[type="button"],
+.elementor-kit-315 input[type="submit"],
+.elementor-kit-315 .elementor-button {
+    font-family: "Campuni", Sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-style: normal;
+    text-decoration: none;
+    color: #FFFFFF;
+    background-color: #36802d;
+    border-style: solid;
+    border-width: 1px 1px 1px 1px;
+    border-color: #0000001A;
+    border-radius: 8px 8px 8px 8px;
+    padding: 12px 16px 12px 16px;
+}
+
+.elementor-kit-315 button:hover,
+.elementor-kit-315 button:focus,
+.elementor-kit-315 input[type="button"]:hover,
+.elementor-kit-315 input[type="button"]:focus,
+.elementor-kit-315 input[type="submit"]:hover,
+.elementor-kit-315 input[type="submit"]:focus,
+.elementor-kit-315 .elementor-button:hover,
+.elementor-kit-315 .elementor-button:focus {
+    color: #FFFFFF;
+    background-color: #0024A9;
+    border-style: solid;
+    border-width: 1px 1px 1px 1px;
+    border-color: #0000001A;
+    border-radius: 8px 8px 8px 8px;
+}
+
+.elementor-kit-315 img {
+    border-radius: 0px 0px 0px 0px;
+}
+
+.elementor-kit-315 label {
+    color: var(--e-global-color-e02f553);
+    font-family: "Campuni", Sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+    line-height: 32px;
+}
+
+.elementor-kit-315 input:not([type="button"]):not([type="submit"]),
+.elementor-kit-315 textarea,
+.elementor-kit-315 .elementor-field-textual {
+    font-family: var(--e-global-typography-text-font-family), Sans-serif;
+    font-size: var(--e-global-typography-text-font-size);
+    font-weight: var(--e-global-typography-text-font-weight);
+    color: var(--e-global-color-e02f553);
+    accent-color: var(--e-global-color-3c21f78);
+    background-color: var(--e-global-color-286958a);
+    border-style: solid;
+    border-width: 1px 1px 1px 1px;
+    border-color: var(--e-global-color-2f1c8aa);
+    border-radius: 10px 10px 10px 10px;
+    padding: 8px 16px 8px 16px;
+}
+
+.elementor-kit-315 input:focus:not([type="button"]):not([type="submit"]),
+.elementor-kit-315 textarea:focus,
+.elementor-kit-315 .elementor-field-textual:focus {
+    color: #061041;
+    accent-color: var(--e-global-color-d6c1417);
+    background-color: var(--e-global-color-c802f94);
+    border-style: solid;
+    border-width: 1px 1px 1px 1px;
+    border-color: var(--e-global-color-primary);
+    border-radius: 10px 10px 10px 10px;
+}
+
+.elementor-section.elementor-section-boxed>.elementor-container {
+    max-width: 1280px;
+}
+
+.e-con {
+    --container-max-width: 1280px;
+}
+
+.elementor-widget:not(:last-child) {
+    margin-block-end: 20px;
+}
+
+.elementor-element {
+    --widgets-spacing: 20px 20px;
+}
+
+    {}
+
+h1.entry-title {
+    display: var(--page-title-display);
+}
+
+.site-header {
+    padding-inline-end: 0px;
+    padding-inline-start: 0px;
+}
+
+.site-header .site-branding .site-logo img {
+    width: 120px;
+    max-width: 120px;
+}
+
+@media(max-width:1366px) {
+
+    .elementor-kit-315 input:not([type="button"]):not([type="submit"]),
+    .elementor-kit-315 textarea,
+    .elementor-kit-315 .elementor-field-textual {
+        font-size: var(--e-global-typography-text-font-size);
+    }
+}
+
+@media(max-width:1024px) {
+
+    .elementor-kit-315 input:not([type="button"]):not([type="submit"]),
+    .elementor-kit-315 textarea,
+    .elementor-kit-315 .elementor-field-textual {
+        font-size: var(--e-global-typography-text-font-size);
+    }
+
+    .elementor-section.elementor-section-boxed>.elementor-container {
+        max-width: 1024px;
+    }
+
+    .e-con {
+        --container-max-width: 1024px;
+    }
+}
+
+@media(max-width:767px) {
+    .elementor-kit-315 {
+        --e-global-typography-text-font-size: 16px;
+        font-size: 16px;
+    }
+
+    .elementor-kit-315 h1 {
+        font-size: 28px;
+    }
+
+    .elementor-kit-315 h2 {
+        font-size: 24px;
+    }
+
+    .elementor-kit-315 h3 {
+        font-size: 20px;
+    }
+
+    .elementor-kit-315 h4 {
+        font-size: 18px;
+    }
+
+    .elementor-kit-315 h5 {
+        font-size: 14px;
+    }
+
+    .elementor-kit-315 h6 {
+        font-size: 14px;
+    }
+
+    .elementor-kit-315 button,
+    .elementor-kit-315 input[type="button"],
+    .elementor-kit-315 input[type="submit"],
+    .elementor-kit-315 .elementor-button {
+        font-size: 14px;
+    }
+
+    .elementor-kit-315 input:not([type="button"]):not([type="submit"]),
+    .elementor-kit-315 textarea,
+    .elementor-kit-315 .elementor-field-textual {
+        font-size: var(--e-global-typography-text-font-size);
+    }
+
+    .elementor-section.elementor-section-boxed>.elementor-container {
+        max-width: 767px;
+    }
+
+    .e-con {
+        --container-max-width: 767px;
+    }
+}
+
+/* Start Custom Fonts CSS */
+/* End Custom Fonts CSS */

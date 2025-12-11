@@ -1,0 +1,247 @@
+.open-modal {
+    cursor: pointer;
+}
+
+/* Modal de Login */
+#loginModal, #signupModal {
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background: rgba(46, 50, 65, 0.9);
+}
+
+.modal-content {
+    margin: 70px auto;
+    background-color: #fff;
+    border: 0px;
+    max-width: 750px;
+}
+
+.modal .white-login {
+    background: #fff;
+    padding: 40px;
+    text-align: center;
+}
+
+.modal .blue-login {
+    background: linear-gradient(180deg, #36802d 0%, #36802d 100%);
+    padding: 40px;
+    text-align: center;
+    color: #fff;
+}
+
+.modal .white-login input {
+    border: none;
+    padding: 7px;
+    width: 100%;
+    margin-bottom: 10px;
+    border-radius: 5px;
+}
+
+.modal .buttons-login {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.modal .buttons-login button {
+    background: #36802d;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Avatar no menu */
+#divImgAvatar {
+    margin-right: 10px;
+    margin-left: 12px;
+    height: 28px;
+    width: 28px;
+}
+
+/* Empresas - Estilos */
+.sasEmpresa {
+    display: flex;
+    flex-direction: row;
+    margin: 5px 0;
+    max-width: 95%;
+}
+
+.sasEmpresaRd {
+    box-sizing: border-box !important;
+    width: 20px;
+    height: 20px;
+    background: #FFFFFF;
+    border: 1px solid #36802d;
+    border-radius: 10px !important;
+    flex: none;
+    order: 0;
+    flex-grow: 0;
+    margin-right: 10px !important;
+}
+
+.sasEmpresaNome {
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 18px;
+    color: #000000;
+    display: flex;
+    flex-direction: column;
+}
+
+.sasEmpresaLink {
+    font-weight: 700;
+    font-size: 12px;
+    text-decoration: underline;
+    text-transform: uppercase;
+    color: #36802d;
+    cursor: pointer;
+}
+
+.sasEmpresaInput {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 0px 12px !important;
+    gap: 8px;
+    height: 50px;
+    background: #FAFCFE;
+    border: 1px solid rgba(0, 0, 0, 0.1) !important;
+    border-radius: 10px !important;
+    flex: none;
+    align-self: stretch;
+    flex-grow: 0;
+    margin: 4px 0;
+    font-family: 'Alegreya Sans', sans-serif !important;
+    font-style: normal;
+    font-weight: 400 !important;
+    font-size: 18px !important;
+    line-height: 20px;
+}
+
+.sasEmpresaInput:focus-visible {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 0px 12px !important;
+    gap: 8px;
+    height: 50px;
+    background: #FAFCFE;
+    border: 1px solid #36802d!important;
+    border-radius: 10px !important;
+    outline-color: #36802d;
+    flex: none;
+    align-self: stretch;
+    flex-grow: 0;
+}
+
+.sasEmpresaBotoes {
+    display: flex;
+    justify-content: space-between;
+}
+
+.sasEmpresaCancelar {
+    box-sizing: border-box !important;
+    display: flex !important;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center !important;
+    padding: 12px 16px !important;
+    gap: 10px;
+    height: 43px;
+    border: 1px solid #36802d !important;
+    border-radius: 12px !important;
+    flex: none;
+    order: 0;
+    flex-grow: 1;
+    background-color: white !important;
+    margin: 0px 5px 0px 0px;
+    font-family: 'Alegreya Sans', sans-serif !important;
+    font-style: normal !important;
+    font-weight: 500 !important;
+    font-size: 16px !important;
+    line-height: 19px;
+    text-align: center !important;
+    text-transform: uppercase !important;
+    color: #36802d !important;
+}
+
+.sasEmpresaSalvar {
+    box-sizing: border-box !important;
+    display: flex !important;
+    flex-direction: row;
+    justify-content: center !important;
+    align-items: center;
+    padding: 12px 16px !important;
+    gap: 8px;
+    width: 125px !important;
+    height: 44px;
+    background: #36802d;
+    border: 1px solid rgba(0, 0, 0, 0.1) !important;
+    border-radius: 12px !important;
+    flex: none;
+    order: 1;
+    flex-grow: 1;
+    margin: 0px 0px 0px 5px;
+    font-family: 'Alegreya Sans', sans-serif !important;
+    font-style: normal !important;
+    font-weight: 700 !important;
+    font-size: 16px !important;
+    line-height: 19px !important;
+    text-align: center !important;
+    text-transform: uppercase !important;
+    color: #FFFFFF !important;
+}
+
+.sasEmpresaDocId {
+    font-weight: normal;
+}
+
+.semborda:not(:last-child):after {
+    border-top-style: none !important;
+    border-top-width: 0px !important;
+}
+
+.spinnerBtnSasEmpresaSalvar {
+    left: 100%;
+    z-index: 1;
+    border: 3px solid #f3f3f3;
+    border-radius: 50%;
+    border-top: 3px solid #3498db;
+    width: 20px;
+    height: 20px;
+    -webkit-animation: spinBtn 2s linear infinite;
+    animation: spinBtn 2s linear infinite;
+}
+
+@-webkit-keyframes spinBtn {
+    0% { -webkit-transform: rotate(0deg); }
+    100% { -webkit-transform: rotate(360deg); }
+}
+
+@keyframes spinBtn {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+
+.erroCadastroEmpresa {
+    color: #F4455A;
+    font-weight: 700;
+    font-size: 14px;
+    display: none;
+}
+
+.errorBorderCadastroEmpresa {
+    border: 1px solid #F4455A !important;
+    border-radius: 10px !important;
+}
